@@ -2,10 +2,13 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
+    "check": "node scripts/check-nitro-json.mjs",
     "dev": "vite dev",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "preview:workaround": "node .output/server/index.mjs"
   },
   "devDependencies": {
+    "@module-federation/vite": "^1.16.8",
     "@types/node": "latest",
     "nitro": "latest",
     "typescript": "latest",
